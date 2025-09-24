@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quiz Website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Quiz App</h1>
+
+    <label class="file-label">
+      Upload CSV:
+      <input type="file" id="fileInput" accept=".csv,text/csv" />
+    </label>
+
+    <div id="quiz" aria-live="polite"></div>
+
+    <div class="controls">
+      <button id="submit" disabled>Submit</button>
+      <button id="reset" disabled>Reset</button>
+    </div>
+
+    <div id="result" aria-live="polite"></div>
+
+    <p class="hint">
+      CSV format: <code>Question,Option1,Option2,Option3,Option4,Answer</code><br />
+      Answer can be: the exact option text (case-insensitive) OR an index (1 = Option1).
+    </p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
